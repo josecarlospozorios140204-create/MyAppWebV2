@@ -1,0 +1,1 @@
+import React from 'react'; export default ()=> <div><h1>Sistema de gestión de usuarios</h1></div>;

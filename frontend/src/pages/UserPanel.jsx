@@ -1,0 +1,1 @@
+import React from 'react'; export default ()=> <div><h2>UserPanel</h2></div>;
